@@ -1,0 +1,7 @@
+14,3,8,1,1
+party1,2,60
+party2,1,59
+party3,14,60
+party4,8,60
+party5,3,60
+party6,1,58
