@@ -47,6 +47,29 @@ This program takes a file specifying table availability at a venue and pending p
 - However, given the constraints, the ordering heuristic, and the depth-first search, it usually produces an effective seating arrangement quickly.
 - The structure reflects practical restaurant priorities: avoid splitting parties if possible, prioritize smaller tables first, and seat parties as efficiently as possible within operational constraints.
 
+### Input File Format
+
+1. First Line: TableSize,TableSize,TableSize,etc.
+2. Subsequent Lines: PartyName,PartySize,ReservationDuration
+
+#### Example:
+
+```
+14,3,8,1,1,2
+party1,2,60
+party2,1,59
+party3,14,60
+party4,8,60
+party5,3,60
+party6,1,58
+```
+
+### Usage
+
+1. Compile source files together (main.cpp, cafe.cpp, reservation.cpp, partyImp.cpp)
+2. Run the program, enter the file name, and select feature mode
+3. If all features are selected, outputs best seating and wait time for next party
+
 ## Potential Improvements
 
 - Divide parts of main.cpp into more functions for readability and testability
@@ -57,3 +80,4 @@ This program takes a file specifying table availability at a venue and pending p
 - Simplify class structure?
 - Add GUI for creating reservations before running algorithm?
 - Documentation?
+
